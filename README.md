@@ -4,7 +4,7 @@
 
 This project builds a **Machine Learning model to predict food delivery duration** based on restaurant, weather, and order details. It is the second part of a two-project series on a synthetic food delivery dataset from Kaggle.
 
-The project covers the complete ML workflow — from data cleaning and EDA to model training, evaluation, and deployment via a **Streamlit web app** where users can predict delivery time interactively.
+The project covers the complete ML workflow - from data cleaning and EDA to model training, evaluation, and deployment via a **Streamlit web app** where users can predict delivery time interactively.
 
 🔗 **Related Project:** [EDA on Synthetic Food Delivery Transactions](https://github.com/Tushar068/EDA_on_Synthetic_Food_Delivery_Transactions)
 
@@ -146,14 +146,14 @@ features = [
 ### Preprocessing
 - Converted `is_weekend` boolean to integer
 - Applied **One Hot Encoding** on `restaurant_city` and `Time_of_Day` using `pd.get_dummies()` with `drop_first=True` to avoid multicollinearity
-- **Train Test Split** — 75% training, 25% testing with `random_state=42`
-- Applied **StandardScaler** on Linear Regression only — tree based models do not require scaling
+- **Train Test Split** - 75% training, 25% testing with `random_state=42`
+- Applied **StandardScaler** on Linear Regression only - tree based models do not require scaling
 
 ### Models Trained
 
 | Model | Notes |
 |---|---|
-| Linear Regression | Baseline model — trained on scaled data |
+| Linear Regression | Baseline model - trained on scaled data |
 | Decision Tree Regressor | `max_depth=5` to prevent overfitting |
 | Random Forest Regressor | `n_estimators=100`, ensemble of 100 trees |
 
@@ -167,10 +167,10 @@ features = [
 | Random Forest | 5.30 | 39.22 | 6.26 | 0.70 |
 | Linear Regression | 5.47 | 42.89 | 6.55 | 0.67 |
 
-**Best Model — Decision Tree Regressor**
+**Best Model - Decision Tree Regressor**
 - R2 of **0.73** means the model explains **73% of the variation** in delivery time
 - Average prediction error of **~5 minutes** which is acceptable for delivery time prediction
-- Remaining 27% variation is likely due to factors not in the dataset — traffic, road conditions, delivery distance
+- Remaining 27% variation is likely due to factors not in the dataset - traffic, road conditions, delivery distance
 
 ---
 
