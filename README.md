@@ -6,7 +6,7 @@ This project builds a **Machine Learning model to predict food delivery duration
 
 The project covers the complete ML workflow — from data cleaning and EDA to model training, evaluation, and deployment via a **Streamlit web app** where users can predict delivery time interactively.
 
-🔗 **Related Project:** [EDA Project](https://github.com/Tushar068/EDA_on_Synthetic_Food_Delivery_Transactions)
+🔗 **Related Project:** [EDA on Synthetic Food Delivery Transactions](https://github.com/Tushar068/EDA_on_Synthetic_Food_Delivery_Transactions)
 
 ---
 
