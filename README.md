@@ -1,13 +1,5 @@
 # 🚚 Food Delivery Duration Prediction
 
-![Python](https://img.shields.io/badge/Python-3.10-blue)
-![Pandas](https://img.shields.io/badge/Pandas-2.0-green)
-![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-1.3-orange)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.0-red)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-
----
-
 ## 📌 Project Overview
 
 This project builds a **Machine Learning model to predict food delivery duration** based on restaurant, weather, and order details. It is the second part of a two-project series on a synthetic food delivery dataset from Kaggle.
@@ -58,20 +50,14 @@ food-delivery-ml/
 
 ## 🛠️ Libraries Used
 
-```python
-import pandas as pd
-import numpy as np
-import seaborn as sns
-import matplotlib.pyplot as plt
-from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import StandardScaler
-from sklearn.linear_model import LinearRegression
-from sklearn.ensemble import RandomForestRegressor
-from sklearn.tree import DecisionTreeRegressor
-from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
-import joblib
-import streamlit as st
-```
+- pandas
+- numpy
+- seaborn
+- matplotlib
+- scikit-learn
+- streamlit
+- joblib
+
 
 ---
 
@@ -117,12 +103,7 @@ Applied IQR method on the target column `delivery_duration_actual`:
 | Upper Fence | 80.0 mins |
 | Outliers Found | 21 |
 
-Outliers were **capped** instead of removed to retain all 9,225 rows:
-```python
-df_delivered['delivery_duration_actual'] = np.where(
-    df_delivered['delivery_duration_actual'] > upper_fence, upper_fence,
-    df_delivered['delivery_duration_actual'])
-```
+Outliers were **capped** instead of removing to retain all 9,225 rows.
 
 ---
 
@@ -212,12 +193,6 @@ An interactive web app where users can predict delivery duration by filling in o
 ### Output
 After clicking **"Predict Delivery Duration"** the app displays the predicted delivery time in minutes.
 
-### Run the App Locally
-```bash
-cd "Delivery Duration Prediction"
-streamlit run app.py
-```
-
 ---
 
 ## 💾 Saved Model Files
@@ -238,23 +213,23 @@ joblib.dump(X.columns.tolist(), 'model_columns.pkl')
 ## ▶️ How to Run
 
 1. Clone the repository
-```bash
-git clone https://github.com/your-username/food-delivery-ml.git
-```
-
-2. Install required libraries
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn streamlit joblib
-```
-
-3. Run the Streamlit app
-```bash
-cd "Delivery Duration Prediction"
-streamlit run app.py
-```
+   `git clone https://github.com/Tushar068/food-delivery-duration-EDA-and-prediction-python`
+2. Install dependencies
+    `pip install pandas numpy matplotlib seaborn scikit-learn streamlit joblib`
+3. Open `Food_Delivery_Duration_EDA_and_Prediction.ipynb` in VS Code or Jupyter and run all cells in order
+4. To launch the Streamlit app
+    `cd "Delivery Duration Prediction" streamlit run app.py`
 
 ---
 
 ## 🔗 Related Project
 
 👉 [EDA on Synthetic Food Delivery Transactions](https://github.com/Tushar068/EDA_on_Synthetic_Food_Delivery_Transactions)
+
+---
+
+## Author
+
+**Tushar Biswas**
+- [LinkedIn](https://www.linkedin.com/in/tushar-biswas03/)
+- [GitHub](https://github.com/Tushar068)
